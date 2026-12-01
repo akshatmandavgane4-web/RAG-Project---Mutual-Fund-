@@ -1,5 +1,5 @@
 {
-  "last_indexed_at": "2026-11-30",
+  "last_indexed_at": "2026-12-01",
   "collection_name": "hdfc_faq_collection",
   "model_name": "BAAI/bge-small-en-v1.5",
   "schemes": {
@@ -19,16 +19,16 @@
           "background": "N/A"
         }
       ],
-      "nav": "\u20b9232.01",
+      "nav": "\u20b9233.62",
       "aum": "\u20b91,00,687.07Cr",
       "category": "Equity \u2014 Mid Cap",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     },
     "hdfc-large-cap-fund-direct-growth": {
       "id": "hdfc-large-cap-fund-direct-growth",
       "name": "HDFC Large Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-      "expense_ratio": "0.99%",
+      "expense_ratio": "0.98%",
       "exit_load": "1% if redeemed within 1 year",
       "min_sip": 100.0,
       "riskometer_class": "Very High",
@@ -40,10 +40,10 @@
           "background": "N/A"
         }
       ],
-      "nav": "\u20b91,283.74",
+      "nav": "\u20b91,299.19",
       "aum": "\u20b937,466.30Cr",
       "category": "Equity \u2014 Large Cap",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     },
     "hdfc-small-cap-fund-direct-growth": {
       "id": "hdfc-small-cap-fund-direct-growth",
@@ -61,10 +61,10 @@
           "background": "N/A"
         }
       ],
-      "nav": "\u20b9155.45",
+      "nav": "\u20b9156.25",
       "aum": "\u20b938,960.36Cr",
       "category": "Equity \u2014 Small Cap",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     },
     "hdfc-gold-etf-fund-of-fund-direct-plan-growth": {
       "id": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
@@ -82,16 +82,16 @@
           "background": "N/A"
         }
       ],
-      "nav": "\u20b939.07",
+      "nav": "\u20b938.68",
       "aum": "\u20b911,488.11Cr",
       "category": "Other \u2014 Gold ETF FoF",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     },
     "hdfc-defence-fund-direct-growth": {
       "id": "hdfc-defence-fund-direct-growth",
       "name": "HDFC Defence Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
-      "expense_ratio": "0.89%",
+      "expense_ratio": "0.88%",
       "exit_load": "1%, if redeemed within 1 year",
       "min_sip": 100.0,
       "riskometer_class": "Very High",
@@ -103,10 +103,10 @@
           "background": "N/A"
         }
       ],
-      "nav": "\u20b930.83",
+      "nav": "\u20b932.25",
       "aum": "\u20b911,130.70Cr",
       "category": "Equity \u2014 Sectoral/Thematic (Defence)",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-01"
     }
   }
 }
